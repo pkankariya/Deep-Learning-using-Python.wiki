@@ -14,19 +14,19 @@ The lab work involves a collection of tasks to be accomplished listed as below.
 
 ## Concepts Incorporated:
 The following concepts have been explored and utilized to work on data of different forms to accomplish different objectives.
-* Dictionary, list and tuples
-* String and sub-string concepts
-* Class and their corresponding functions and approaches
-* Multiple Regression along with RSME and R2 methods of performance evaluation
-* Data Analysis
-* Classification - Naive Bayes, Support Vector Machine (Linear SVM) and K-Nearest Neighbors
-* K-Means Clustering along with silhouette score approach of performance evaluation and elbow method to determine optimal clusters
+* Linear regression sequential data analysis 
+* Logistic regression data analysis
+* Image classification using CNN model
+* CNN model-based text classification
+* LSTM model-based text classification
+* Autoencoding resulting in encoding and decoding of images
 
 ## Data Sets Used:
 Multiple data sets have been to accomplish different objectives.
-* Diabetes (Clustering)
-* Boston Housing (Multiple Regression)
-* Bank (Classification)
+* Heart disease
+* 10 Monkey species or Natural images (Image classification)
+* Sentiment analysis on movie reviews (Text classification)
+* MNIST data set
 
 ## Question 1:
 
