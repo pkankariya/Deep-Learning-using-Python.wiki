@@ -50,3 +50,33 @@ The dictionary displayed to the user is:
 {'akash': [('Physics', 90), ('Chemistry', 95)], 'gaurav': [('Arts', 92)], 'anand': [14], 'suraj': [('History', 20)], 'akhil': [('Chemistry', 25)], 'ashish': [('Maths', 30)]}
 
 ![Dictionary Output](https://github.com/pkankariya/Python-and-Deep-Learning-Programming/blob/master/Lab_Python/Question_1/Images/Output.PNG)
+
+## Question 3:
+
+### Workflow:
+To accomplish :
+* Identify t
+
+## Question 4:
+
+### Workflow:
+To accomplish :
+* Identify t
+
+## Question 5:
+
+### Workflow:
+To accomplish :
+* Identify t
+
+## Question 6:
+
+### Workflow:
+To accomplish :
+* Identify t
+
+## Question 7:
+
+### Workflow:
+To accomplish :
+* Identify t
