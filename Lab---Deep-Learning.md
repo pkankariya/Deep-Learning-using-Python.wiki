@@ -29,7 +29,7 @@ Multiple data sets have been to accomplish different objectives.
 * MNIST data set
 
 ## General Process of Workflow:
-The basic flow of work involved across all the questions is:
+The basic flow of work involved across all the deep learning concepts are explained below.
 
 ### Basic Analytical Process:
 * Identify the data set to be used for the deep learning model
@@ -51,6 +51,9 @@ Along with the basic steps of identifying and loading the data set as input, pre
 * Evaluate the performance of the model derived using the test data
 * Identify the accuracy and loss associated with the model obtained from tensor flow
 * Visualize the results (accuracy, loss) obtained from the tensor flow as graphical presentation
+
+## Parameters & Evaluation:
+The parameters involved in the building of the deep learning model varies based on the approach used and the purpose of the use case. The models obtained are evaluated both on a general basis as well as based on tensor flow.
 
 ## References:
 Along with the in-class programming lessons, online resources were also referred to some of which are listed as follows.
