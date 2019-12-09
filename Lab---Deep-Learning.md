@@ -52,13 +52,6 @@ Along with the basic steps of identifying and loading the data set as input, pre
 * Identify the accuracy and loss associated with the model obtained from tensor flow
 * Visualize the results (accuracy, loss) obtained from the tensor flow as graphical presentation
 
-## Parameters Involved:
-
-## Evaluation:
-
-## Conclusion:
-
-
 ## References:
 Along with the in-class programming lessons, online resources were also referred to some of which are listed as follows.
 * Google search
