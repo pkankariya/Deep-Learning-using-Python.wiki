@@ -55,6 +55,9 @@ Along with the basic steps of identifying and loading the data set as input, pre
 ## Parameters & Evaluation:
 The parameters involved in the building of the deep learning model varies based on the approach used and the purpose of the use case. The models obtained are evaluated both on a general basis as well as based on tensor flow.
 
+## Code, Results & Graphs:
+The source codes, results and graphs obtained for each of the use case may be accessed from the code section of github. The link to access the same is [source codes, results and graphs](https://github.com/pkankariya/Deep-Learning-using-Python/tree/master/LAB_DL_PK).
+
 ## References:
 Along with the in-class programming lessons, online resources were also referred to some of which are listed as follows.
 * Google search
