@@ -28,7 +28,29 @@ Multiple data sets have been to accomplish different objectives.
 * Sentiment analysis on movie reviews (Text classification)
 * MNIST data set
 
-## Process Flow:
+## General Process of Workflow:
+The basic flow of work involved across all the questions is:
+
+### Basic Analytical Process:
+* Identify the data set to be used for the deep learning model
+* Load the appropriate data set as needed
+* Preprocess the data set to identify the more prominent and important features, eliminating the less important or irrelevant features
+* Split the data set into training, validation and test data sets to be used on the model
+* Identify the deep learning model to be used for the process of deep learning
+* Identify the input, hidden (one or more as considered appropriate) and output layers to be applied to the model defined
+* Compile the model using appropriate optimizer, loss and metrics functions
+* Using the training data set, fit the model defined
+* Evaluate the efficiency of the model derived using the test data
+* Identify the accuracy and loss associated with the model obtained using the test data
+* Visualize the results (accuracy, loss) obtained as graphical presentation
+
+### Tensor Flow Based Analysis:
+Along with the basic steps of identifying and loading the data set as input, preprocessing the data, splitting it into training and test data sets and defined the model and its associated layers to be used, the following steps are also included as a part of tensor flow based analysis of the deep learning models.
+* Define the tensor call back model using Tensor Board
+* Using the training data set, fit the model incorporating the tensor call back
+* Evaluate the performance of the model derived using the test data
+* Identify the accuracy and loss associated with the model obtained from tensor flow
+* Visualize the results (accuracy, loss) obtained from the tensor flow as graphical presentation
 
 ## Parameters Involved:
 
