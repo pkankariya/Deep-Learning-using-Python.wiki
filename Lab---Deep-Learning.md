@@ -27,3 +27,10 @@ Multiple data sets have been to accomplish different objectives.
 * 10 Monkey species or Natural images (Image classification)
 * Sentiment analysis on movie reviews (Text classification)
 * MNIST data set
+
+## References:
+Along with the in-class programming lessons, online resources were also referred to some of which are listed as follows.
+* Google search
+* https://towardsdatascience.com/
+* wikipedia
+* https://www.geeksforgeeks.org/machine-learning/
