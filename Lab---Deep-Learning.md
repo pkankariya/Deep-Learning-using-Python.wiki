@@ -28,6 +28,19 @@ Multiple data sets have been to accomplish different objectives.
 * Sentiment analysis on movie reviews (Text classification)
 * MNIST data set
 
+## Process Flow:
+
+## Parameters Involved:
+
+## Evaluation:
+
+## Introduction:
+
+## Introduction:
+
+## Conclusion:
+
+
 ## References:
 Along with the in-class programming lessons, online resources were also referred to some of which are listed as follows.
 * Google search
